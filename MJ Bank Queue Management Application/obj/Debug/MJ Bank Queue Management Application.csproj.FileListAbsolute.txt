@@ -1,0 +1,7 @@
+C:\Users\User\Desktop\Chrissy\UJ\Business Information Technology\Third Year\DSW 3A\Lab exercises\222032320_Makieya_LabEx4\MJ Bank Queue Management Application\bin\Debug\MJ Bank Queue Management Application.exe.config
+C:\Users\User\Desktop\Chrissy\UJ\Business Information Technology\Third Year\DSW 3A\Lab exercises\222032320_Makieya_LabEx4\MJ Bank Queue Management Application\bin\Debug\MJ Bank Queue Management Application.exe
+C:\Users\User\Desktop\Chrissy\UJ\Business Information Technology\Third Year\DSW 3A\Lab exercises\222032320_Makieya_LabEx4\MJ Bank Queue Management Application\bin\Debug\MJ Bank Queue Management Application.pdb
+C:\Users\User\Desktop\Chrissy\UJ\Business Information Technology\Third Year\DSW 3A\Lab exercises\222032320_Makieya_LabEx4\MJ Bank Queue Management Application\obj\Debug\MJ Bank Queue Management Application.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Chrissy\UJ\Business Information Technology\Third Year\DSW 3A\Lab exercises\222032320_Makieya_LabEx4\MJ Bank Queue Management Application\obj\Debug\MJ Bank Queue Management Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Chrissy\UJ\Business Information Technology\Third Year\DSW 3A\Lab exercises\222032320_Makieya_LabEx4\MJ Bank Queue Management Application\obj\Debug\MJ Bank Queue Management Application.exe
+C:\Users\User\Desktop\Chrissy\UJ\Business Information Technology\Third Year\DSW 3A\Lab exercises\222032320_Makieya_LabEx4\MJ Bank Queue Management Application\obj\Debug\MJ Bank Queue Management Application.pdb
